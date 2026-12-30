@@ -138,7 +138,15 @@ Developed an integrated analytics solution to explore logistics operations, moni
 
 Tonda Ramakrishna
 
+## Dashboard Previews
 
+### Power BI Dashboard
+
+![Power BI Dashboard](docs/screenshots/powerbi_dashboard.png)
+
+### Tableau Dashboard
+
+![Tableau Dashboard](docs/screenshots/tableau_dashboard.png)
 
 
 
