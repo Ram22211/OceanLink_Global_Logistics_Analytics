@@ -1,0 +1,58 @@
+Port_ID,Port_Name,Country,Port_Type,Port_Status,Port_Source
+SGSIN,Port of Singapore,Singapore,Seaport,Active,Original
+CNSHA,Port of Shanghai,China,Seaport,Active,Original
+CNNGB,Port of Ningbo-Zhoushan,China,Seaport,Active,Original
+CNSZX,Port of Shenzhen,China,Seaport,Active,Original
+CNGZU,Port of Guangzhou,China,Seaport,Active,Original
+KRPUS,Port of Busan,South Korea,Seaport,Active,Original
+HKHKG,Port of Hong Kong,Hong Kong SAR,Seaport,Active,Original
+MYPKG,Port Klang,Malaysia,Seaport,Active,Original
+THLCH,Laem Chabang Port,Thailand,Seaport,Active,Original
+VNSGN,Port of Ho Chi Minh City,Vietnam,Seaport,Active,Original
+INNSA,Jawaharlal Nehru Port (Nhava Sheva),India,Seaport,Active,Original
+INMUN,Mundra Port,India,Seaport,Active,Original
+INMAA,Chennai Port,India,Seaport,Active,Original
+INCCU,Syama Prasad Mookerjee Port (Kolkata),India,River Port,Active,Original
+INCOK,Cochin Port,India,Seaport,Active,Original
+INVTZ,Visakhapatnam Port,India,Seaport,Active,Original
+AEAUH,Khalifa Port,United Arab Emirates,Seaport,Active,Original
+AEJEA,Jebel Ali Port,United Arab Emirates,Seaport,Active,Original
+SARUH,King Abdulaziz Port (Dammam),Saudi Arabia,Seaport,Active,Original
+OMSOH,Port of Sohar,Oman,Seaport,Active,Original
+NLRTM,Port of Rotterdam,Netherlands,Seaport,Active,Original
+BEANR,Port of Antwerp-Bruges,Belgium,Seaport,Active,Original
+DEHAM,Port of Hamburg,Germany,Seaport,Active,Original
+FRLEH,Port of Le Havre,France,Seaport,Active,Original
+ESALG,Port of Algeciras,Spain,Seaport,Active,Original
+ITGOA,Port of Genoa,Italy,Seaport,Active,Original
+GRPIR,Port of Piraeus,Greece,Seaport,Active,Original
+GBFXT,Port of Felixstowe,United Kingdom,Seaport,Active,Original
+USLAX,Port of Los Angeles,United States,Seaport,Active,Original
+USLGB,Port of Long Beach,United States,Seaport,Active,Original
+USNYC,Port of New York & New Jersey,United States,Seaport,Active,Original
+CAVAN,Port of Vancouver,Canada,Seaport,Active,Original
+MXZLO,Port of Manzanillo,Mexico,Seaport,Active,Original
+BRSSZ,Port of Santos,Brazil,Seaport,Active,Original
+CLVAP,Port of Valparaíso,Chile,Seaport,Active,Original
+PADOB,Port of Balboa,Panama,Seaport,Active,Original
+ZADUR,Port of Durban,South Africa,Seaport,Active,Original
+EGPSD,Port Said,Egypt,Seaport,Active,Original
+AUMEL,Port of Melbourne,Australia,Seaport,Active,Original
+NZAKL,Port of Auckland,New Zealand,Seaport,Active,Original
+AUSYD,Port of Sydney,Australia,Seaport,Active,Added from shipment data
+CNQDG,Port of Qingdao,China,Seaport,Active,Added from shipment data
+CNXMN,Port of Xiamen,China,Seaport,Active,Added from shipment data
+COCTG,Port of Cartagena,Colombia,Seaport,Active,Added from shipment data
+EGALY,Port of Alexandria,Egypt,Seaport,Active,Added from shipment data
+ESVLC,Port of Valencia,Spain,Seaport,Active,Added from shipment data
+IDJKT,Port of Jakarta,Indonesia,Seaport,Active,Added from shipment data
+JPTYO,Port of Tokyo,Japan,Seaport,Active,Added from shipment data
+JPYOK,Port of Yokohama,Japan,Seaport,Active,Added from shipment data
+KRINC,Port of Incheon,South Korea,Seaport,Active,Added from shipment data
+MXVER,Port of Veracruz,Mexico,Seaport,Active,Added from shipment data
+MYTPP,Port of Tanjung Pelepas,Malaysia,Seaport,Active,Added from shipment data
+PHMNL,Port of Manila,Philippines,Seaport,Active,Added from shipment data
+QADOH,Hamad Port (Doha),Qatar,Seaport,Active,Added from shipment data
+TWKHH,Port of Kaohsiung,Taiwan,Seaport,Active,Added from shipment data
+USHOU,Port of Houston,United States,Seaport,Active,Added from shipment data
+USSAV,Port of Savannah,United States,Seaport,Active,Added from shipment data

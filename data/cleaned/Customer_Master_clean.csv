@@ -1,0 +1,553 @@
+Customer_ID,Customer_Name,Customer_Type,Contact_Details,Customer_Status,City,Country
+CUST100001,Zenith Electronics Solutions,Exporter,sales@zenithelectronicssolutions.com,Active,Hamburg,Germany
+CUST100002,BlueWave Electronics Solutions,Importer,operations@bluewaveelectronicssolutions.com,Active,Dubai,United Arab Emirates
+CUST100003,Orion Electronics Solutions,Distributor,support@orionelectronicssolutions.com,Active,Delhi,India
+CUST100004,Sunrise Electronics Solutions,Manufacturer,operations@sunriseelectronicssolutions.com,Active,Dubai,United Arab Emirates
+CUST100005,Apex Electronics Solutions,Exporter,support@apexelectronicssolutions.com,Active,Bengaluru,India
+CUST100006,Vertex Electronics Solutions,Retailer,operations@vertexelectronicssolutions.com,Active,Melbourne,Australia
+CUST100007,Prime Electronics Solutions,Importer,imports@primeelectronicssolutions.com,Active,Mumbai,India
+CUST100008,Evergreen Electronics Solutions,Exporter,logistics@evergreenelectronicssolution.com,Active,Hamburg,Germany
+CUST100009,Global Electronics Solutions,E-commerce,logistics@globalelectronicssolutions.com,Inactive,Hyderabad,India
+CUST100010,Nova Electronics Solutions,Importer,support@novaelectronicssolutions.com,Active,Tokyo,Japan
+CUST100011,Sterling Electronics Solutions,E-commerce,imports@sterlingelectronicssolutions.com,Active,Rotterdam,Netherlands
+CUST100012,Horizon Electronics Solutions,E-commerce,logistics@horizonelectronicssolutions.com,On Hold,Shenzhen,China
+CUST100013,Pioneer Electronics Solutions,E-commerce,exports@pioneerelectronicssolutions.com,Active,Singapore,Singapore
+CUST100014,Metro Electronics Solutions,Retailer,support@metroelectronicssolutions.com,Active,Shenzhen,China
+CUST100015,Quantum Electronics Solutions,Retailer,procurement@quantumelectronicssolutions.com,On Hold,Bengaluru,India
+CUST100016,United Electronics Solutions,Manufacturer,procurement@unitedelectronicssolutions.com,Active,Tokyo,Japan
+CUST100017,Pacific Electronics Solutions,E-commerce,operations@pacificelectronicssolutions.com,Active,Busan,South Korea
+CUST100018,Alliance Electronics Solutions,Distributor,operations@allianceelectronicssolutions.com,Active,Mumbai,India
+CUST100019,Elite Electronics Solutions,Importer,imports@eliteelectronicssolutions.com,Active,Delhi,India
+CUST100020,Swift Electronics Solutions,Exporter,support@swiftelectronicssolutions.com,Active,Ningbo,China
+CUST100021,Summit Electronics Solutions,E-commerce,imports@summitelectronicssolutions.com,Active,Busan,South Korea
+CUST100022,Crystal Electronics Solutions,Importer,procurement@crystalelectronicssolutions.com,Active,Incheon,South Korea
+CUST100023,Golden Electronics Solutions,Importer,imports@goldenelectronicssolutions.com,Active,Mumbai,India
+CUST100024,GreenLeaf Electronics Solutions,Distributor,sales@greenleafelectronicssolution.com,Active,Busan,South Korea
+CUST100025,Silverline Electronics Solutions,Manufacturer,exports@silverlineelectronicssolutio.com,On Hold,Incheon,South Korea
+CUST100026,Velocity Electronics Solutions,E-commerce,logistics@velocityelectronicssolutions.com,Active,New York,United States
+CUST100027,Atlas Electronics Solutions,Importer,logistics@atlaselectronicssolutions.com,Active,Busan,South Korea
+CUST100028,Fusion Electronics Solutions,E-commerce,exports@fusionelectronicssolutions.com,Active,Shenzhen,China
+CUST100029,Vision Electronics Solutions,Retailer,sales@visionelectronicssolutions.com,Inactive,Mumbai,India
+CUST100030,Dynamic Electronics Solutions,Distributor,imports@dynamicelectronicssolutions.com,Active,Busan,South Korea
+CUST100031,Royal Electronics Solutions,E-commerce,exports@royalelectronicssolutions.com,Active,Sydney,Australia
+CUST100032,Precision Electronics Solutions,Exporter,exports@precisionelectronicssolution.com,Active,Hyderabad,India
+CUST100033,Northern Electronics Solutions,Importer,exports@northernelectronicssolutions.com,Active,Yokohama,Japan
+CUST100034,Southern Electronics Solutions,Manufacturer,imports@southernelectronicssolutions.com,Active,Singapore,Singapore
+CUST100035,Eastern Electronics Solutions,Distributor,exports@easternelectronicssolutions.com,Inactive,New York,United States
+CUST100036,Western Electronics Solutions,Importer,operations@westernelectronicssolutions.com,Active,New York,United States
+CUST100037,Infinity Electronics Solutions,Manufacturer,operations@infinityelectronicssolutions.com,Active,Houston,United States
+CUST100038,Bright Electronics Solutions,Exporter,logistics@brightelectronicssolutions.com,Active,Busan,South Korea
+CUST100039,Grand Electronics Solutions,Retailer,logistics@grandelectronicssolutions.com,Active,Ningbo,China
+CUST100040,Capital Electronics Solutions,Exporter,support@capitalelectronicssolutions.com,Active,Melbourne,Australia
+CUST100041,Zenith Automotive Solutions,Manufacturer,logistics@zenithautomotivesolutions.com,Active,Bengaluru,India
+CUST100042,BlueWave Automotive Solutions,Distributor,operations@bluewaveautomotivesolutions.com,Active,Singapore,Singapore
+CUST100043,Orion Automotive Solutions,Manufacturer,logistics@orionautomotivesolutions.com,Active,Busan,South Korea
+CUST100044,Sunrise Automotive Solutions,Retailer,exports@sunriseautomotivesolutions.com,Active,New York,United States
+CUST100045,Apex Automotive Solutions,Exporter,operations@apexautomotivesolutions.com,Active,Mumbai,India
+CUST100046,Vertex Automotive Solutions,Retailer,exports@vertexautomotivesolutions.com,Active,Houston,United States
+CUST100047,Prime Automotive Solutions,Retailer,operations@primeautomotivesolutions.com,Active,New York,United States
+CUST100048,Evergreen Automotive Solutions,Exporter,exports@evergreenautomotivesolutions.com,Active,New York,United States
+CUST100049,Global Automotive Solutions,Exporter,imports@globalautomotivesolutions.com,Inactive,Busan,South Korea
+CUST100050,Nova Automotive Solutions,Distributor,operations@novaautomotivesolutions.com,Active,Kolkata,India
+CUST100051,Sterling Automotive Solutions,E-commerce,exports@sterlingautomotivesolutions.com,Active,Yokohama,Japan
+CUST100052,Horizon Automotive Solutions,Distributor,imports@horizonautomotivesolutions.com,Active,Busan,South Korea
+CUST100053,Pioneer Automotive Solutions,E-commerce,support@pioneerautomotivesolutions.com,Active,Mumbai,India
+CUST100054,Metro Automotive Solutions,Distributor,support@metroautomotivesolutions.com,Active,Melbourne,Australia
+CUST100055,Quantum Automotive Solutions,E-commerce,support@quantumautomotivesolutions.com,Active,Rotterdam,Netherlands
+CUST100056,United Automotive Solutions,Retailer,imports@unitedautomotivesolutions.com,Active,Sydney,Australia
+CUST100057,Pacific Automotive Solutions,Importer,logistics@pacificautomotivesolutions.com,Active,Kolkata,India
+CUST100058,Alliance Automotive Solutions,Distributor,logistics@allianceautomotivesolutions.com,Active,Incheon,South Korea
+CUST100059,Elite Automotive Solutions,Distributor,logistics@eliteautomotivesolutions.com,Active,Dubai,United Arab Emirates
+CUST100060,Swift Automotive Solutions,Exporter,support@swiftautomotivesolutions.com,Active,Shenzhen,China
+CUST100061,Summit Automotive Solutions,Exporter,exports@summitautomotivesolutions.com,Active,Busan,South Korea
+CUST100062,Crystal Automotive Solutions,Exporter,imports@crystalautomotivesolutions.com,Active,Rotterdam,Netherlands
+CUST100063,Golden Automotive Solutions,E-commerce,support@goldenautomotivesolutions.com,Active,Rotterdam,Netherlands
+CUST100064,GreenLeaf Automotive Solutions,Retailer,operations@greenleafautomotivesolutions.com,Active,Chennai,India
+CUST100065,Silverline Automotive Solutions,Importer,sales@silverlineautomotivesolution.com,Active,Shenzhen,China
+CUST100066,Velocity Automotive Solutions,Exporter,operations@velocityautomotivesolutions.com,Active,Los Angeles,United States
+CUST100067,Atlas Automotive Solutions,E-commerce,procurement@atlasautomotivesolutions.com,Active,Ningbo,China
+CUST100068,Fusion Automotive Solutions,E-commerce,operations@fusionautomotivesolutions.com,Inactive,Incheon,South Korea
+CUST100069,Vision Automotive Solutions,Manufacturer,operations@visionautomotivesolutions.com,Active,Hyderabad,India
+CUST100070,Dynamic Automotive Solutions,Manufacturer,logistics@dynamicautomotivesolutions.com,Active,Shanghai,China
+CUST100071,Royal Automotive Solutions,Exporter,sales@royalautomotivesolutions.com,Active,Busan,South Korea
+CUST100072,Precision Automotive Solutions,Exporter,sales@precisionautomotivesolutions.com,Active,Yokohama,Japan
+CUST100073,Northern Automotive Solutions,E-commerce,procurement@northernautomotivesolutions.com,Active,Delhi,India
+CUST100074,Southern Automotive Solutions,Importer,procurement@southernautomotivesolutions.com,Active,Bengaluru,India
+CUST100075,Eastern Automotive Solutions,Importer,exports@easternautomotivesolutions.com,Active,Kolkata,India
+CUST100076,Western Automotive Solutions,Exporter,exports@westernautomotivesolutions.com,Active,Delhi,India
+CUST100077,Infinity Automotive Solutions,E-commerce,logistics@infinityautomotivesolutions.com,Active,Kolkata,India
+CUST100078,Bright Automotive Solutions,Manufacturer,support@brightautomotivesolutions.com,Active,New York,United States
+CUST100079,Grand Automotive Solutions,Distributor,procurement@grandautomotivesolutions.com,Active,Yokohama,Japan
+CUST100080,Capital Automotive Solutions,Importer,exports@capitalautomotivesolutions.com,Active,New York,United States
+CUST100081,Zenith Pharma Solutions,Importer,exports@zenithpharmasolutions.com,Active,Melbourne,Australia
+CUST100082,BlueWave Pharma Solutions,Manufacturer,sales@bluewavepharmasolutions.com,Active,Shenzhen,China
+CUST100083,Orion Pharma Solutions,Distributor,support@orionpharmasolutions.com,Active,Shenzhen,China
+CUST100084,Sunrise Pharma Solutions,Manufacturer,sales@sunrisepharmasolutions.com,Active,Ningbo,China
+CUST100085,Apex Pharma Solutions,Manufacturer,procurement@apexpharmasolutions.com,Active,Los Angeles,United States
+CUST100086,Vertex Pharma Solutions,Manufacturer,support@vertexpharmasolutions.com,Active,Sydney,Australia
+CUST100087,Prime Pharma Solutions,Retailer,operations@primepharmasolutions.com,Inactive,Melbourne,Australia
+CUST100088,Evergreen Pharma Solutions,Distributor,procurement@evergreenpharmasolutions.com,Active,Busan,South Korea
+CUST100089,Global Pharma Solutions,Distributor,support@globalpharmasolutions.com,Active,Melbourne,Australia
+CUST100090,Nova Pharma Solutions,Distributor,sales@novapharmasolutions.com,Active,Incheon,South Korea
+CUST100091,Sterling Pharma Solutions,Importer,sales@sterlingpharmasolutions.com,Active,Mumbai,India
+CUST100092,Horizon Pharma Solutions,E-commerce,logistics@horizonpharmasolutions.com,Active,Bengaluru,India
+CUST100093,Pioneer Pharma Solutions,Distributor,exports@pioneerpharmasolutions.com,Active,Bengaluru,India
+CUST100094,Metro Pharma Solutions,Exporter,support@metropharmasolutions.com,Active,Kolkata,India
+CUST100095,Quantum Pharma Solutions,Exporter,sales@quantumpharmasolutions.com,On Hold,Chennai,India
+CUST100096,United Pharma Solutions,Importer,operations@unitedpharmasolutions.com,Active,Delhi,India
+CUST100097,Pacific Pharma Solutions,Distributor,support@pacificpharmasolutions.com,Active,Los Angeles,United States
+CUST100098,Alliance Pharma Solutions,Distributor,sales@alliancepharmasolutions.com,Active,Kolkata,India
+CUST100099,Elite Pharma Solutions,Manufacturer,sales@elitepharmasolutions.com,Active,Ningbo,China
+CUST100100,Swift Pharma Solutions,Manufacturer,logistics@swiftpharmasolutions.com,Active,Houston,United States
+CUST100101,Summit Pharma Solutions,Importer,imports@summitpharmasolutions.com,Active,Melbourne,Australia
+CUST100102,Crystal Pharma Solutions,Retailer,imports@crystalpharmasolutions.com,Active,Incheon,South Korea
+CUST100103,Golden Pharma Solutions,Retailer,imports@goldenpharmasolutions.com,Active,Sydney,Australia
+CUST100104,GreenLeaf Pharma Solutions,Manufacturer,support@greenleafpharmasolutions.com,Active,Sydney,Australia
+CUST100105,Silverline Pharma Solutions,Importer,operations@silverlinepharmasolutions.com,Active,Yokohama,Japan
+CUST100106,Velocity Pharma Solutions,Distributor,sales@velocitypharmasolutions.com,Active,Chennai,India
+CUST100107,Atlas Pharma Solutions,Exporter,sales@atlaspharmasolutions.com,Active,Ningbo,China
+CUST100108,Fusion Pharma Solutions,Distributor,operations@fusionpharmasolutions.com,Active,Los Angeles,United States
+CUST100109,Vision Pharma Solutions,Importer,logistics@visionpharmasolutions.com,Active,Ningbo,China
+CUST100110,Dynamic Pharma Solutions,Distributor,support@dynamicpharmasolutions.com,Active,Kolkata,India
+CUST100111,Royal Pharma Solutions,Distributor,support@royalpharmasolutions.com,Active,Melbourne,Australia
+CUST100112,Precision Pharma Solutions,Retailer,imports@precisionpharmasolutions.com,Active,Shanghai,China
+CUST100113,Northern Pharma Solutions,E-commerce,support@northernpharmasolutions.com,Active,Yokohama,Japan
+CUST100114,Southern Pharma Solutions,Retailer,procurement@southernpharmasolutions.com,Active,Incheon,South Korea
+CUST100115,Eastern Pharma Solutions,Exporter,imports@easternpharmasolutions.com,Active,Hamburg,Germany
+CUST100116,Western Pharma Solutions,Exporter,support@westernpharmasolutions.com,Active,Sydney,Australia
+CUST100117,Infinity Pharma Solutions,Distributor,sales@infinitypharmasolutions.com,Active,Incheon,South Korea
+CUST100118,Bright Pharma Solutions,Exporter,procurement@brightpharmasolutions.com,Active,Melbourne,Australia
+CUST100119,Grand Pharma Solutions,Retailer,exports@grandpharmasolutions.com,Active,Singapore,Singapore
+CUST100120,Capital Pharma Solutions,Exporter,imports@capitalpharmasolutions.com,Active,Singapore,Singapore
+CUST100121,Zenith Foods Solutions,Exporter,logistics@zenithfoodssolutions.com,Active,Kolkata,India
+CUST100122,BlueWave Foods Solutions,Importer,sales@bluewavefoodssolutions.com,Active,Shanghai,China
+CUST100123,Orion Foods Solutions,Importer,procurement@orionfoodssolutions.com,Active,Dubai,United Arab Emirates
+CUST100124,Sunrise Foods Solutions,Retailer,procurement@sunrisefoodssolutions.com,On Hold,Dubai,United Arab Emirates
+CUST100125,Apex Foods Solutions,Importer,support@apexfoodssolutions.com,Active,Los Angeles,United States
+CUST100126,Vertex Foods Solutions,Retailer,exports@vertexfoodssolutions.com,Active,Kolkata,India
+CUST100127,Prime Foods Solutions,E-commerce,procurement@primefoodssolutions.com,Active,Tokyo,Japan
+CUST100128,Evergreen Foods Solutions,Distributor,operations@evergreenfoodssolutions.com,Inactive,Busan,South Korea
+CUST100129,Global Foods Solutions,Exporter,sales@globalfoodssolutions.com,Active,Kolkata,India
+CUST100130,Nova Foods Solutions,Manufacturer,procurement@novafoodssolutions.com,Active,Busan,South Korea
+CUST100131,Sterling Foods Solutions,Distributor,sales@sterlingfoodssolutions.com,Active,Busan,South Korea
+CUST100132,Horizon Foods Solutions,E-commerce,exports@horizonfoodssolutions.com,Active,Yokohama,Japan
+CUST100133,Pioneer Foods Solutions,Retailer,support@pioneerfoodssolutions.com,Active,Dubai,United Arab Emirates
+CUST100134,Metro Foods Solutions,E-commerce,logistics@metrofoodssolutions.com,Active,Sydney,Australia
+CUST100135,Quantum Foods Solutions,Importer,imports@quantumfoodssolutions.com,Active,Houston,United States
+CUST100136,United Foods Solutions,E-commerce,exports@unitedfoodssolutions.com,Active,Yokohama,Japan
+CUST100137,Pacific Foods Solutions,Retailer,imports@pacificfoodssolutions.com,Active,Singapore,Singapore
+CUST100138,Alliance Foods Solutions,Manufacturer,procurement@alliancefoodssolutions.com,Active,New York,United States
+CUST100139,Elite Foods Solutions,Manufacturer,logistics@elitefoodssolutions.com,Active,Hyderabad,India
+CUST100140,Swift Foods Solutions,Exporter,exports@swiftfoodssolutions.com,Active,Dubai,United Arab Emirates
+CUST100141,Summit Foods Solutions,Manufacturer,sales@summitfoodssolutions.com,Inactive,Shanghai,China
+CUST100142,Crystal Foods Solutions,Manufacturer,logistics@crystalfoodssolutions.com,Active,Ningbo,China
+CUST100143,Golden Foods Solutions,Manufacturer,procurement@goldenfoodssolutions.com,Active,Mumbai,India
+CUST100144,GreenLeaf Foods Solutions,Exporter,sales@greenleaffoodssolutions.com,Active,Mumbai,India
+CUST100145,Silverline Foods Solutions,Importer,imports@silverlinefoodssolutions.com,Active,Delhi,India
+CUST100146,Velocity Foods Solutions,Retailer,operations@velocityfoodssolutions.com,Active,Chennai,India
+CUST100147,Atlas Foods Solutions,Exporter,sales@atlasfoodssolutions.com,Active,Chennai,India
+CUST100148,Fusion Foods Solutions,Manufacturer,sales@fusionfoodssolutions.com,Active,Incheon,South Korea
+CUST100149,Vision Foods Solutions,Retailer,sales@visionfoodssolutions.com,Active,Sydney,Australia
+CUST100150,Dynamic Foods Solutions,E-commerce,procurement@dynamicfoodssolutions.com,Active,Rotterdam,Netherlands
+CUST100151,Royal Foods Solutions,E-commerce,imports@royalfoodssolutions.com,Active,Dubai,United Arab Emirates
+CUST100152,Precision Foods Solutions,Exporter,support@precisionfoodssolutions.com,Active,Melbourne,Australia
+CUST100153,Northern Foods Solutions,Importer,logistics@northernfoodssolutions.com,Active,Melbourne,Australia
+CUST100154,Southern Foods Solutions,E-commerce,support@southernfoodssolutions.com,Active,Incheon,South Korea
+CUST100155,Eastern Foods Solutions,Manufacturer,imports@easternfoodssolutions.com,Active,Chennai,India
+CUST100156,Western Foods Solutions,Exporter,operations@westernfoodssolutions.com,Active,Los Angeles,United States
+CUST100157,Infinity Foods Solutions,Exporter,operations@infinityfoodssolutions.com,Active,Shenzhen,China
+CUST100158,Bright Foods Solutions,Distributor,support@brightfoodssolutions.com,Inactive,Singapore,Singapore
+CUST100159,Grand Foods Solutions,Manufacturer,exports@grandfoodssolutions.com,Active,Sydney,Australia
+CUST100160,Capital Foods Solutions,Distributor,procurement@capitalfoodssolutions.com,Active,Tokyo,Japan
+CUST100161,Zenith Textiles Solutions,Retailer,imports@zenithtextilessolutions.com,Inactive,Hamburg,Germany
+CUST100162,BlueWave Textiles Solutions,Exporter,support@bluewavetextilessolutions.com,Active,Delhi,India
+CUST100163,Orion Textiles Solutions,E-commerce,operations@oriontextilessolutions.com,On Hold,Rotterdam,Netherlands
+CUST100164,Sunrise Textiles Solutions,E-commerce,sales@sunrisetextilessolutions.com,Active,Yokohama,Japan
+CUST100165,Apex Textiles Solutions,Retailer,exports@apextextilessolutions.com,Active,Los Angeles,United States
+CUST100166,Vertex Textiles Solutions,Distributor,imports@vertextextilessolutions.com,Active,New York,United States
+CUST100167,Prime Textiles Solutions,Manufacturer,sales@primetextilessolutions.com,Active,Tokyo,Japan
+CUST100168,Evergreen Textiles Solutions,Importer,exports@evergreentextilessolutions.com,Active,Tokyo,Japan
+CUST100169,Global Textiles Solutions,Manufacturer,exports@globaltextilessolutions.com,Active,Rotterdam,Netherlands
+CUST100170,Nova Textiles Solutions,Importer,operations@novatextilessolutions.com,Active,Delhi,India
+CUST100171,Sterling Textiles Solutions,Exporter,logistics@sterlingtextilessolutions.com,Active,New York,United States
+CUST100172,Horizon Textiles Solutions,Retailer,imports@horizontextilessolutions.com,Active,Dubai,United Arab Emirates
+CUST100173,Pioneer Textiles Solutions,Manufacturer,imports@pioneertextilessolutions.com,Active,Melbourne,Australia
+CUST100174,Metro Textiles Solutions,Retailer,logistics@metrotextilessolutions.com,Active,Ningbo,China
+CUST100175,Quantum Textiles Solutions,Distributor,procurement@quantumtextilessolutions.com,Active,Los Angeles,United States
+CUST100176,United Textiles Solutions,Retailer,exports@unitedtextilessolutions.com,On Hold,Hyderabad,India
+CUST100177,Pacific Textiles Solutions,Distributor,sales@pacifictextilessolutions.com,Active,Dubai,United Arab Emirates
+CUST100178,Alliance Textiles Solutions,Exporter,support@alliancetextilessolutions.com,Active,Los Angeles,United States
+CUST100179,Elite Textiles Solutions,Importer,sales@elitetextilessolutions.com,Active,Shanghai,China
+CUST100180,Swift Textiles Solutions,Distributor,imports@swifttextilessolutions.com,Active,Busan,South Korea
+CUST100181,Summit Textiles Solutions,Exporter,exports@summittextilessolutions.com,Active,Hamburg,Germany
+CUST100182,Crystal Textiles Solutions,Exporter,operations@crystaltextilessolutions.com,Active,Tokyo,Japan
+CUST100183,Golden Textiles Solutions,Exporter,support@goldentextilessolutions.com,Active,Rotterdam,Netherlands
+CUST100184,GreenLeaf Textiles Solutions,Exporter,support@greenleaftextilessolutions.com,Active,Shanghai,China
+CUST100185,Silverline Textiles Solutions,Exporter,logistics@silverlinetextilessolutions.com,Active,Ningbo,China
+CUST100186,Velocity Textiles Solutions,E-commerce,sales@velocitytextilessolutions.com,Active,Hamburg,Germany
+CUST100187,Atlas Textiles Solutions,Importer,operations@atlastextilessolutions.com,Inactive,Chennai,India
+CUST100188,Fusion Textiles Solutions,Exporter,support@fusiontextilessolutions.com,Active,Bengaluru,India
+CUST100189,Vision Textiles Solutions,Manufacturer,procurement@visiontextilessolutions.com,Active,Busan,South Korea
+CUST100190,Dynamic Textiles Solutions,Exporter,imports@dynamictextilessolutions.com,Active,Yokohama,Japan
+CUST100191,Royal Textiles Solutions,Distributor,imports@royaltextilessolutions.com,On Hold,Hyderabad,India
+CUST100192,Precision Textiles Solutions,Exporter,exports@precisiontextilessolutions.com,Active,Yokohama,Japan
+CUST100193,Northern Textiles Solutions,Importer,imports@northerntextilessolutions.com,Inactive,Bengaluru,India
+CUST100194,Southern Textiles Solutions,Retailer,support@southerntextilessolutions.com,Active,Busan,South Korea
+CUST100195,Eastern Textiles Solutions,Importer,support@easterntextilessolutions.com,Inactive,Delhi,India
+CUST100196,Western Textiles Solutions,Distributor,exports@westerntextilessolutions.com,Active,Kolkata,India
+CUST100197,Infinity Textiles Solutions,Distributor,procurement@infinitytextilessolutions.com,Active,Tokyo,Japan
+CUST100198,Bright Textiles Solutions,Manufacturer,sales@brighttextilessolutions.com,Active,Chennai,India
+CUST100199,Grand Textiles Solutions,Exporter,exports@grandtextilessolutions.com,Active,Mumbai,India
+CUST100200,Capital Textiles Solutions,Manufacturer,imports@capitaltextilessolutions.com,Active,Shanghai,China
+CUST100201,Zenith Chemicals Solutions,Distributor,operations@zenithchemicalssolutions.com,Active,Tokyo,Japan
+CUST100202,BlueWave Chemicals Solutions,Manufacturer,sales@bluewavechemicalssolutions.com,Active,Kolkata,India
+CUST100203,Orion Chemicals Solutions,Retailer,logistics@orionchemicalssolutions.com,Active,Shanghai,China
+CUST100204,Sunrise Chemicals Solutions,E-commerce,logistics@sunrisechemicalssolutions.com,Active,Incheon,South Korea
+CUST100205,Apex Chemicals Solutions,Retailer,operations@apexchemicalssolutions.com,Inactive,Kolkata,India
+CUST100206,Vertex Chemicals Solutions,Retailer,operations@vertexchemicalssolutions.com,Active,Incheon,South Korea
+CUST100207,Prime Chemicals Solutions,Importer,procurement@primechemicalssolutions.com,Inactive,Shanghai,China
+CUST100208,Evergreen Chemicals Solutions,Manufacturer,support@evergreenchemicalssolutions.com,Active,Chennai,India
+CUST100209,Global Chemicals Solutions,E-commerce,imports@globalchemicalssolutions.com,Active,Rotterdam,Netherlands
+CUST100210,Nova Chemicals Solutions,Manufacturer,operations@novachemicalssolutions.com,Active,Los Angeles,United States
+CUST100211,Sterling Chemicals Solutions,Distributor,support@sterlingchemicalssolutions.com,Active,Singapore,Singapore
+CUST100212,Horizon Chemicals Solutions,Manufacturer,support@horizonchemicalssolutions.com,Active,Delhi,India
+CUST100213,Pioneer Chemicals Solutions,Exporter,imports@pioneerchemicalssolutions.com,Active,Delhi,India
+CUST100214,Metro Chemicals Solutions,E-commerce,support@metrochemicalssolutions.com,Active,Hamburg,Germany
+CUST100215,Quantum Chemicals Solutions,Exporter,procurement@quantumchemicalssolutions.com,Active,Chennai,India
+CUST100216,United Chemicals Solutions,Exporter,procurement@unitedchemicalssolutions.com,Active,Mumbai,India
+CUST100217,Pacific Chemicals Solutions,Distributor,procurement@pacificchemicalssolutions.com,Active,Shanghai,China
+CUST100218,Alliance Chemicals Solutions,Importer,operations@alliancechemicalssolutions.com,Active,Rotterdam,Netherlands
+CUST100219,Elite Chemicals Solutions,Manufacturer,logistics@elitechemicalssolutions.com,Active,Delhi,India
+CUST100220,Swift Chemicals Solutions,Importer,support@swiftchemicalssolutions.com,Active,Hamburg,Germany
+CUST100221,Summit Chemicals Solutions,Importer,operations@summitchemicalssolutions.com,Active,Ningbo,China
+CUST100222,Crystal Chemicals Solutions,Exporter,sales@crystalchemicalssolutions.com,Active,Busan,South Korea
+CUST100223,Golden Chemicals Solutions,Exporter,support@goldenchemicalssolutions.com,Active,Chennai,India
+CUST100224,GreenLeaf Chemicals Solutions,Distributor,operations@greenleafchemicalssolutions.com,Active,Chennai,India
+CUST100225,Silverline Chemicals Solutions,E-commerce,support@silverlinechemicalssolutions.com,Active,New York,United States
+CUST100226,Velocity Chemicals Solutions,Distributor,operations@velocitychemicalssolutions.com,Active,Shanghai,China
+CUST100227,Atlas Chemicals Solutions,Retailer,procurement@atlaschemicalssolutions.com,Active,Busan,South Korea
+CUST100228,Fusion Chemicals Solutions,E-commerce,logistics@fusionchemicalssolutions.com,Active,Bengaluru,India
+CUST100229,Vision Chemicals Solutions,Exporter,operations@visionchemicalssolutions.com,Active,Hyderabad,India
+CUST100230,Dynamic Chemicals Solutions,Exporter,sales@dynamicchemicalssolutions.com,Active,Singapore,Singapore
+CUST100231,Royal Chemicals Solutions,Importer,operations@royalchemicalssolutions.com,Active,Busan,South Korea
+CUST100232,Precision Chemicals Solutions,Exporter,logistics@precisionchemicalssolutions.com,Active,Ningbo,China
+CUST100233,Northern Chemicals Solutions,Retailer,procurement@northernchemicalssolutions.com,Active,Shanghai,China
+CUST100234,Southern Chemicals Solutions,Manufacturer,logistics@southernchemicalssolutions.com,Active,Yokohama,Japan
+CUST100235,Eastern Chemicals Solutions,Manufacturer,logistics@easternchemicalssolutions.com,Active,Hyderabad,India
+CUST100236,Western Chemicals Solutions,E-commerce,sales@westernchemicalssolutions.com,Active,Incheon,South Korea
+CUST100237,Infinity Chemicals Solutions,Manufacturer,logistics@infinitychemicalssolutions.com,Active,Houston,United States
+CUST100238,Bright Chemicals Solutions,Manufacturer,sales@brightchemicalssolutions.com,Active,Mumbai,India
+CUST100239,Grand Chemicals Solutions,Importer,imports@grandchemicalssolutions.com,Active,Yokohama,Japan
+CUST100240,Capital Chemicals Solutions,E-commerce,logistics@capitalchemicalssolutions.com,Active,Yokohama,Japan
+CUST100241,Zenith Engineering Solutions,Manufacturer,sales@zenithengineeringsolutions.com,Active,Shenzhen,China
+CUST100242,BlueWave Engineering Solutions,Importer,procurement@bluewaveengineeringsolutions.com,Active,Hamburg,Germany
+CUST100243,Orion Engineering Solutions,Distributor,imports@orionengineeringsolutions.com,Active,Dubai,United Arab Emirates
+CUST100244,Sunrise Engineering Solutions,Retailer,operations@sunriseengineeringsolutions.com,Active,Tokyo,Japan
+CUST100245,Apex Engineering Solutions,Retailer,imports@apexengineeringsolutions.com,Inactive,Mumbai,India
+CUST100246,Vertex Engineering Solutions,Manufacturer,exports@vertexengineeringsolutions.com,Active,Mumbai,India
+CUST100247,Prime Engineering Solutions,Importer,exports@primeengineeringsolutions.com,Active,Bengaluru,India
+CUST100248,Evergreen Engineering Solutions,Exporter,exports@evergreenengineeringsolution.com,Active,Tokyo,Japan
+CUST100249,Global Engineering Solutions,Manufacturer,imports@globalengineeringsolutions.com,Active,Chennai,India
+CUST100250,Nova Engineering Solutions,Distributor,exports@novaengineeringsolutions.com,Active,Busan,South Korea
+CUST100251,Sterling Engineering Solutions,Manufacturer,imports@sterlingengineeringsolutions.com,Active,Tokyo,Japan
+CUST100252,Horizon Engineering Solutions,Importer,exports@horizonengineeringsolutions.com,Active,Shanghai,China
+CUST100253,Pioneer Engineering Solutions,Manufacturer,logistics@pioneerengineeringsolutions.com,Active,Los Angeles,United States
+CUST100254,Metro Engineering Solutions,Retailer,support@metroengineeringsolutions.com,Active,Delhi,India
+CUST100255,Quantum Engineering Solutions,Distributor,support@quantumengineeringsolutions.com,Active,Bengaluru,India
+CUST100256,United Engineering Solutions,E-commerce,logistics@unitedengineeringsolutions.com,On Hold,Sydney,Australia
+CUST100257,Pacific Engineering Solutions,Manufacturer,procurement@pacificengineeringsolutions.com,Active,Dubai,United Arab Emirates
+CUST100258,Alliance Engineering Solutions,Retailer,procurement@allianceengineeringsolutions.com,Active,Sydney,Australia
+CUST100259,Elite Engineering Solutions,Distributor,procurement@eliteengineeringsolutions.com,Active,New York,United States
+CUST100260,Swift Engineering Solutions,Manufacturer,imports@swiftengineeringsolutions.com,Active,Los Angeles,United States
+CUST100261,Summit Engineering Solutions,Retailer,sales@summitengineeringsolutions.com,Active,Rotterdam,Netherlands
+CUST100262,Crystal Engineering Solutions,Manufacturer,sales@crystalengineeringsolutions.com,Active,Rotterdam,Netherlands
+CUST100263,Golden Engineering Solutions,Exporter,operations@goldenengineeringsolutions.com,Active,Sydney,Australia
+CUST100264,GreenLeaf Engineering Solutions,Manufacturer,logistics@greenleafengineeringsolution.com,Active,Chennai,India
+CUST100265,Silverline Engineering Solutions,Distributor,imports@silverlineengineeringsolutio.com,Active,Hamburg,Germany
+CUST100266,Velocity Engineering Solutions,Exporter,support@velocityengineeringsolutions.com,On Hold,Shanghai,China
+CUST100267,Atlas Engineering Solutions,Distributor,imports@atlasengineeringsolutions.com,Active,Los Angeles,United States
+CUST100268,Fusion Engineering Solutions,Retailer,support@fusionengineeringsolutions.com,Active,Shanghai,China
+CUST100269,Vision Engineering Solutions,E-commerce,operations@visionengineeringsolutions.com,Active,Chennai,India
+CUST100270,Dynamic Engineering Solutions,Manufacturer,operations@dynamicengineeringsolutions.com,Active,Houston,United States
+CUST100271,Royal Engineering Solutions,Importer,exports@royalengineeringsolutions.com,Active,New York,United States
+CUST100272,Precision Engineering Solutions,Exporter,logistics@precisionengineeringsolution.com,Active,Los Angeles,United States
+CUST100273,Northern Engineering Solutions,Distributor,logistics@northernengineeringsolutions.com,Active,Houston,United States
+CUST100274,Southern Engineering Solutions,E-commerce,sales@southernengineeringsolutions.com,Active,Chennai,India
+CUST100275,Eastern Engineering Solutions,Importer,exports@easternengineeringsolutions.com,Active,Ningbo,China
+CUST100276,Western Engineering Solutions,Retailer,operations@westernengineeringsolutions.com,Active,Delhi,India
+CUST100277,Infinity Engineering Solutions,E-commerce,operations@infinityengineeringsolutions.com,Active,Busan,South Korea
+CUST100278,Bright Engineering Solutions,Exporter,logistics@brightengineeringsolutions.com,Active,Houston,United States
+CUST100279,Grand Engineering Solutions,Manufacturer,support@grandengineeringsolutions.com,Inactive,Los Angeles,United States
+CUST100280,Capital Engineering Solutions,Exporter,imports@capitalengineeringsolutions.com,Active,Houston,United States
+CUST100281,Zenith Retail Solutions,E-commerce,imports@zenithretailsolutions.com,Active,Incheon,South Korea
+CUST100282,BlueWave Retail Solutions,Importer,support@bluewaveretailsolutions.com,Active,Melbourne,Australia
+CUST100283,Orion Retail Solutions,Importer,imports@orionretailsolutions.com,Active,Delhi,India
+CUST100284,Sunrise Retail Solutions,Importer,procurement@sunriseretailsolutions.com,Active,New York,United States
+CUST100285,Apex Retail Solutions,Manufacturer,logistics@apexretailsolutions.com,Active,Shenzhen,China
+CUST100286,Vertex Retail Solutions,Exporter,exports@vertexretailsolutions.com,Active,Busan,South Korea
+CUST100287,Prime Retail Solutions,Retailer,operations@primeretailsolutions.com,Active,Delhi,India
+CUST100288,Evergreen Retail Solutions,Retailer,exports@evergreenretailsolutions.com,Active,Kolkata,India
+CUST100289,Global Retail Solutions,Retailer,operations@globalretailsolutions.com,Active,Hyderabad,India
+CUST100290,Nova Retail Solutions,Manufacturer,procurement@novaretailsolutions.com,Active,Hamburg,Germany
+CUST100291,Sterling Retail Solutions,Retailer,procurement@sterlingretailsolutions.com,Active,Yokohama,Japan
+CUST100292,Horizon Retail Solutions,Exporter,sales@horizonretailsolutions.com,Active,Mumbai,India
+CUST100293,Pioneer Retail Solutions,Importer,imports@pioneerretailsolutions.com,Active,Tokyo,Japan
+CUST100294,Metro Retail Solutions,Exporter,imports@metroretailsolutions.com,Active,Melbourne,Australia
+CUST100295,Quantum Retail Solutions,Manufacturer,imports@quantumretailsolutions.com,Active,Tokyo,Japan
+CUST100296,United Retail Solutions,Manufacturer,operations@unitedretailsolutions.com,Active,Kolkata,India
+CUST100297,Pacific Retail Solutions,Retailer,procurement@pacificretailsolutions.com,Active,Los Angeles,United States
+CUST100298,Alliance Retail Solutions,Distributor,operations@allianceretailsolutions.com,Active,Ningbo,China
+CUST100299,Elite Retail Solutions,E-commerce,operations@eliteretailsolutions.com,Active,Tokyo,Japan
+CUST100300,Swift Retail Solutions,Distributor,logistics@swiftretailsolutions.com,Active,Shanghai,China
+CUST100301,Summit Retail Solutions,Retailer,exports@summitretailsolutions.com,Inactive,Sydney,Australia
+CUST100302,Crystal Retail Solutions,Distributor,logistics@crystalretailsolutions.com,Active,Dubai,United Arab Emirates
+CUST100303,Golden Retail Solutions,Importer,procurement@goldenretailsolutions.com,Active,Delhi,India
+CUST100304,GreenLeaf Retail Solutions,Distributor,operations@greenleafretailsolutions.com,Active,Yokohama,Japan
+CUST100305,Silverline Retail Solutions,Distributor,procurement@silverlineretailsolutions.com,Active,Hamburg,Germany
+CUST100306,Velocity Retail Solutions,Retailer,imports@velocityretailsolutions.com,Active,Rotterdam,Netherlands
+CUST100307,Atlas Retail Solutions,Importer,procurement@atlasretailsolutions.com,Active,Shenzhen,China
+CUST100308,Fusion Retail Solutions,Retailer,procurement@fusionretailsolutions.com,Active,Chennai,India
+CUST100309,Vision Retail Solutions,Importer,exports@visionretailsolutions.com,On Hold,Rotterdam,Netherlands
+CUST100310,Dynamic Retail Solutions,Exporter,support@dynamicretailsolutions.com,Active,Mumbai,India
+CUST100311,Royal Retail Solutions,Exporter,support@royalretailsolutions.com,Active,Incheon,South Korea
+CUST100312,Precision Retail Solutions,Distributor,operations@precisionretailsolutions.com,Active,Singapore,Singapore
+CUST100313,Northern Retail Solutions,Retailer,exports@northernretailsolutions.com,On Hold,Tokyo,Japan
+CUST100314,Southern Retail Solutions,Exporter,sales@southernretailsolutions.com,Active,Los Angeles,United States
+CUST100315,Eastern Retail Solutions,Exporter,sales@easternretailsolutions.com,Active,Ningbo,China
+CUST100316,Western Retail Solutions,Importer,support@westernretailsolutions.com,Active,Delhi,India
+CUST100317,Infinity Retail Solutions,Distributor,exports@infinityretailsolutions.com,Active,Mumbai,India
+CUST100318,Bright Retail Solutions,E-commerce,procurement@brightretailsolutions.com,Inactive,Ningbo,China
+CUST100319,Grand Retail Solutions,Manufacturer,support@grandretailsolutions.com,Inactive,Rotterdam,Netherlands
+CUST100320,Capital Retail Solutions,Retailer,exports@capitalretailsolutions.com,Active,Los Angeles,United States
+CUST100321,Zenith Consumer Solutions,Retailer,logistics@zenithconsumersolutions.com,Inactive,Delhi,India
+CUST100322,BlueWave Consumer Solutions,Distributor,procurement@bluewaveconsumersolutions.com,Active,Delhi,India
+CUST100323,Orion Consumer Solutions,Distributor,operations@orionconsumersolutions.com,Active,Kolkata,India
+CUST100324,Sunrise Consumer Solutions,Manufacturer,exports@sunriseconsumersolutions.com,Active,Ningbo,China
+CUST100325,Apex Consumer Solutions,Importer,imports@apexconsumersolutions.com,Active,Melbourne,Australia
+CUST100326,Vertex Consumer Solutions,Exporter,imports@vertexconsumersolutions.com,Active,Houston,United States
+CUST100327,Prime Consumer Solutions,Exporter,exports@primeconsumersolutions.com,Active,Ningbo,China
+CUST100328,Evergreen Consumer Solutions,Importer,operations@evergreenconsumersolutions.com,Active,Hyderabad,India
+CUST100329,Global Consumer Solutions,Importer,imports@globalconsumersolutions.com,Active,Dubai,United Arab Emirates
+CUST100330,Nova Consumer Solutions,Retailer,logistics@novaconsumersolutions.com,Active,Delhi,India
+CUST100331,Sterling Consumer Solutions,Exporter,operations@sterlingconsumersolutions.com,On Hold,Mumbai,India
+CUST100332,Horizon Consumer Solutions,Importer,procurement@horizonconsumersolutions.com,Active,New York,United States
+CUST100333,Pioneer Consumer Solutions,Distributor,logistics@pioneerconsumersolutions.com,Active,Melbourne,Australia
+CUST100334,Metro Consumer Solutions,Manufacturer,exports@metroconsumersolutions.com,Active,New York,United States
+CUST100335,Quantum Consumer Solutions,Manufacturer,logistics@quantumconsumersolutions.com,Active,Yokohama,Japan
+CUST100336,United Consumer Solutions,E-commerce,operations@unitedconsumersolutions.com,Active,Delhi,India
+CUST100337,Pacific Consumer Solutions,Manufacturer,sales@pacificconsumersolutions.com,Active,Mumbai,India
+CUST100338,Alliance Consumer Solutions,Manufacturer,imports@allianceconsumersolutions.com,Active,Kolkata,India
+CUST100339,Elite Consumer Solutions,Retailer,exports@eliteconsumersolutions.com,Active,Shenzhen,China
+CUST100340,Swift Consumer Solutions,Manufacturer,logistics@swiftconsumersolutions.com,Active,Busan,South Korea
+CUST100341,Summit Consumer Solutions,Exporter,logistics@summitconsumersolutions.com,Active,Dubai,United Arab Emirates
+CUST100342,Crystal Consumer Solutions,Manufacturer,logistics@crystalconsumersolutions.com,Active,Rotterdam,Netherlands
+CUST100343,Golden Consumer Solutions,E-commerce,sales@goldenconsumersolutions.com,Active,Houston,United States
+CUST100344,GreenLeaf Consumer Solutions,E-commerce,exports@greenleafconsumersolutions.com,Active,Kolkata,India
+CUST100345,Silverline Consumer Solutions,Retailer,support@silverlineconsumersolutions.com,Active,Singapore,Singapore
+CUST100346,Velocity Consumer Solutions,Manufacturer,operations@velocityconsumersolutions.com,Active,Incheon,South Korea
+CUST100347,Atlas Consumer Solutions,Retailer,exports@atlasconsumersolutions.com,Active,Mumbai,India
+CUST100348,Fusion Consumer Solutions,Manufacturer,procurement@fusionconsumersolutions.com,Active,Mumbai,India
+CUST100349,Vision Consumer Solutions,Importer,logistics@visionconsumersolutions.com,Active,Yokohama,Japan
+CUST100350,Dynamic Consumer Solutions,Manufacturer,procurement@dynamicconsumersolutions.com,Active,Melbourne,Australia
+CUST100351,Royal Consumer Solutions,Distributor,exports@royalconsumersolutions.com,Active,Hamburg,Germany
+CUST100352,Precision Consumer Solutions,Manufacturer,support@precisionconsumersolutions.com,Active,Mumbai,India
+CUST100353,Northern Consumer Solutions,E-commerce,sales@northernconsumersolutions.com,Active,Ningbo,China
+CUST100354,Southern Consumer Solutions,Manufacturer,imports@southernconsumersolutions.com,Active,Incheon,South Korea
+CUST100355,Eastern Consumer Solutions,Retailer,logistics@easternconsumersolutions.com,Active,Incheon,South Korea
+CUST100356,Western Consumer Solutions,E-commerce,support@westernconsumersolutions.com,Active,Chennai,India
+CUST100357,Infinity Consumer Solutions,Distributor,procurement@infinityconsumersolutions.com,Inactive,Bengaluru,India
+CUST100358,Bright Consumer Solutions,Importer,sales@brightconsumersolutions.com,Active,Incheon,South Korea
+CUST100359,Grand Consumer Solutions,Retailer,sales@grandconsumersolutions.com,Active,New York,United States
+CUST100360,Capital Consumer Solutions,Manufacturer,support@capitalconsumersolutions.com,Active,Dubai,United Arab Emirates
+CUST100361,Zenith Steel Solutions,Exporter,procurement@zenithsteelsolutions.com,Inactive,Ningbo,China
+CUST100362,BlueWave Steel Solutions,Importer,sales@bluewavesteelsolutions.com,Active,Busan,South Korea
+CUST100363,Orion Steel Solutions,Distributor,operations@orionsteelsolutions.com,Active,Sydney,Australia
+CUST100364,Sunrise Steel Solutions,E-commerce,procurement@sunrisesteelsolutions.com,Active,Sydney,Australia
+CUST100365,Apex Steel Solutions,E-commerce,procurement@apexsteelsolutions.com,Active,Chennai,India
+CUST100366,Vertex Steel Solutions,Manufacturer,exports@vertexsteelsolutions.com,Active,Houston,United States
+CUST100367,Prime Steel Solutions,Distributor,operations@primesteelsolutions.com,Active,Los Angeles,United States
+CUST100368,Evergreen Steel Solutions,Retailer,operations@evergreensteelsolutions.com,Active,Singapore,Singapore
+CUST100369,Global Steel Solutions,Distributor,procurement@globalsteelsolutions.com,Active,Hamburg,Germany
+CUST100370,Nova Steel Solutions,Distributor,logistics@novasteelsolutions.com,Active,Hamburg,Germany
+CUST100371,Sterling Steel Solutions,Exporter,exports@sterlingsteelsolutions.com,Active,Kolkata,India
+CUST100372,Horizon Steel Solutions,Exporter,support@horizonsteelsolutions.com,Active,Shenzhen,China
+CUST100373,Pioneer Steel Solutions,Importer,operations@pioneersteelsolutions.com,Active,Yokohama,Japan
+CUST100374,Metro Steel Solutions,Distributor,exports@metrosteelsolutions.com,Active,Los Angeles,United States
+CUST100375,Quantum Steel Solutions,Exporter,support@quantumsteelsolutions.com,Active,Tokyo,Japan
+CUST100376,United Steel Solutions,Distributor,operations@unitedsteelsolutions.com,Active,Busan,South Korea
+CUST100377,Pacific Steel Solutions,E-commerce,sales@pacificsteelsolutions.com,Active,Incheon,South Korea
+CUST100378,Alliance Steel Solutions,E-commerce,support@alliancesteelsolutions.com,Active,Kolkata,India
+CUST100379,Elite Steel Solutions,Distributor,procurement@elitesteelsolutions.com,Inactive,Kolkata,India
+CUST100380,Swift Steel Solutions,Manufacturer,logistics@swiftsteelsolutions.com,Active,Shenzhen,China
+CUST100381,Summit Steel Solutions,Manufacturer,logistics@summitsteelsolutions.com,Active,Delhi,India
+CUST100382,Crystal Steel Solutions,Distributor,sales@crystalsteelsolutions.com,Inactive,Hamburg,Germany
+CUST100383,Golden Steel Solutions,Manufacturer,sales@goldensteelsolutions.com,Active,New York,United States
+CUST100384,GreenLeaf Steel Solutions,Manufacturer,procurement@greenleafsteelsolutions.com,Active,Shenzhen,China
+CUST100385,Silverline Steel Solutions,E-commerce,procurement@silverlinesteelsolutions.com,Active,Ningbo,China
+CUST100386,Velocity Steel Solutions,E-commerce,exports@velocitysteelsolutions.com,Active,Delhi,India
+CUST100387,Atlas Steel Solutions,Distributor,sales@atlassteelsolutions.com,Active,Ningbo,China
+CUST100388,Fusion Steel Solutions,Exporter,logistics@fusionsteelsolutions.com,Inactive,Rotterdam,Netherlands
+CUST100389,Vision Steel Solutions,Distributor,exports@visionsteelsolutions.com,Active,Sydney,Australia
+CUST100390,Dynamic Steel Solutions,Distributor,procurement@dynamicsteelsolutions.com,Active,Shanghai,China
+CUST100391,Royal Steel Solutions,Importer,support@royalsteelsolutions.com,Active,Incheon,South Korea
+CUST100392,Precision Steel Solutions,Importer,support@precisionsteelsolutions.com,Active,New York,United States
+CUST100393,Northern Steel Solutions,Manufacturer,support@northernsteelsolutions.com,Inactive,Tokyo,Japan
+CUST100394,Southern Steel Solutions,Importer,exports@southernsteelsolutions.com,Active,Kolkata,India
+CUST100395,Eastern Steel Solutions,Distributor,logistics@easternsteelsolutions.com,Active,Yokohama,Japan
+CUST100396,Western Steel Solutions,Importer,operations@westernsteelsolutions.com,On Hold,Sydney,Australia
+CUST100397,Infinity Steel Solutions,Manufacturer,operations@infinitysteelsolutions.com,Active,Delhi,India
+CUST100398,Bright Steel Solutions,Retailer,logistics@brightsteelsolutions.com,Active,Shanghai,China
+CUST100399,Grand Steel Solutions,Exporter,logistics@grandsteelsolutions.com,Active,Los Angeles,United States
+CUST100400,Capital Steel Solutions,Distributor,sales@capitalsteelsolutions.com,Active,Yokohama,Japan
+CUST100401,Zenith Energy Solutions,E-commerce,support@zenithenergysolutions.com,Active,Los Angeles,United States
+CUST100402,BlueWave Energy Solutions,Manufacturer,procurement@bluewaveenergysolutions.com,Inactive,Melbourne,Australia
+CUST100403,Orion Energy Solutions,Retailer,exports@orionenergysolutions.com,Active,Incheon,South Korea
+CUST100404,Sunrise Energy Solutions,Retailer,support@sunriseenergysolutions.com,Active,Shanghai,China
+CUST100405,Apex Energy Solutions,Retailer,operations@apexenergysolutions.com,Active,Rotterdam,Netherlands
+CUST100406,Vertex Energy Solutions,Retailer,logistics@vertexenergysolutions.com,Active,Houston,United States
+CUST100407,Prime Energy Solutions,Distributor,imports@primeenergysolutions.com,Active,Mumbai,India
+CUST100408,Evergreen Energy Solutions,E-commerce,sales@evergreenenergysolutions.com,Active,Hyderabad,India
+CUST100409,Global Energy Solutions,Manufacturer,support@globalenergysolutions.com,Active,Dubai,United Arab Emirates
+CUST100410,Nova Energy Solutions,Retailer,imports@novaenergysolutions.com,Active,Dubai,United Arab Emirates
+CUST100411,Sterling Energy Solutions,Distributor,operations@sterlingenergysolutions.com,Inactive,Los Angeles,United States
+CUST100412,Horizon Energy Solutions,Importer,operations@horizonenergysolutions.com,Active,Delhi,India
+CUST100413,Pioneer Energy Solutions,Manufacturer,imports@pioneerenergysolutions.com,Active,Los Angeles,United States
+CUST100414,Metro Energy Solutions,E-commerce,operations@metroenergysolutions.com,Active,Singapore,Singapore
+CUST100415,Quantum Energy Solutions,Retailer,operations@quantumenergysolutions.com,Active,Sydney,Australia
+CUST100416,United Energy Solutions,Retailer,exports@unitedenergysolutions.com,Active,Rotterdam,Netherlands
+CUST100417,Pacific Energy Solutions,E-commerce,exports@pacificenergysolutions.com,Active,Shenzhen,China
+CUST100418,Alliance Energy Solutions,Exporter,imports@allianceenergysolutions.com,Active,Rotterdam,Netherlands
+CUST100419,Elite Energy Solutions,Distributor,imports@eliteenergysolutions.com,Active,Mumbai,India
+CUST100420,Swift Energy Solutions,Importer,exports@swiftenergysolutions.com,Active,Singapore,Singapore
+CUST100421,Summit Energy Solutions,Exporter,sales@summitenergysolutions.com,Active,Bengaluru,India
+CUST100422,Crystal Energy Solutions,Manufacturer,procurement@crystalenergysolutions.com,Active,Melbourne,Australia
+CUST100423,Golden Energy Solutions,Exporter,sales@goldenenergysolutions.com,Active,Houston,United States
+CUST100424,GreenLeaf Energy Solutions,Distributor,procurement@greenleafenergysolutions.com,Active,Ningbo,China
+CUST100425,Silverline Energy Solutions,Exporter,logistics@silverlineenergysolutions.com,Active,Rotterdam,Netherlands
+CUST100426,Velocity Energy Solutions,Retailer,support@velocityenergysolutions.com,Active,Ningbo,China
+CUST100427,Atlas Energy Solutions,Importer,exports@atlasenergysolutions.com,Active,Los Angeles,United States
+CUST100428,Fusion Energy Solutions,Manufacturer,sales@fusionenergysolutions.com,Active,Rotterdam,Netherlands
+CUST100429,Vision Energy Solutions,Retailer,support@visionenergysolutions.com,Active,Ningbo,China
+CUST100430,Dynamic Energy Solutions,Distributor,support@dynamicenergysolutions.com,Active,Kolkata,India
+CUST100431,Royal Energy Solutions,Retailer,operations@royalenergysolutions.com,Active,Kolkata,India
+CUST100432,Precision Energy Solutions,Exporter,procurement@precisionenergysolutions.com,Active,Bengaluru,India
+CUST100433,Northern Energy Solutions,Manufacturer,imports@northernenergysolutions.com,Active,Sydney,Australia
+CUST100434,Southern Energy Solutions,Exporter,exports@southernenergysolutions.com,Active,Singapore,Singapore
+CUST100435,Eastern Energy Solutions,Distributor,operations@easternenergysolutions.com,Active,Shenzhen,China
+CUST100436,Western Energy Solutions,Importer,sales@westernenergysolutions.com,Active,Incheon,South Korea
+CUST100437,Infinity Energy Solutions,E-commerce,operations@infinityenergysolutions.com,Active,Rotterdam,Netherlands
+CUST100438,Bright Energy Solutions,Retailer,operations@brightenergysolutions.com,Active,Incheon,South Korea
+CUST100439,Grand Energy Solutions,Retailer,logistics@grandenergysolutions.com,Active,Melbourne,Australia
+CUST100440,Capital Energy Solutions,Distributor,procurement@capitalenergysolutions.com,Active,Incheon,South Korea
+CUST100441,Zenith Medical Solutions,Retailer,support@zenithmedicalsolutions.com,Active,Incheon,South Korea
+CUST100442,BlueWave Medical Solutions,Retailer,support@bluewavemedicalsolutions.com,Active,Delhi,India
+CUST100443,Orion Medical Solutions,E-commerce,support@orionmedicalsolutions.com,Active,Busan,South Korea
+CUST100444,Sunrise Medical Solutions,Retailer,sales@sunrisemedicalsolutions.com,Active,Shanghai,China
+CUST100445,Apex Medical Solutions,Retailer,support@apexmedicalsolutions.com,Active,Hyderabad,India
+CUST100446,Vertex Medical Solutions,Manufacturer,exports@vertexmedicalsolutions.com,Active,Sydney,Australia
+CUST100447,Prime Medical Solutions,Exporter,logistics@primemedicalsolutions.com,Active,Shanghai,China
+CUST100448,Evergreen Medical Solutions,Manufacturer,support@evergreenmedicalsolutions.com,Active,Delhi,India
+CUST100449,Global Medical Solutions,E-commerce,logistics@globalmedicalsolutions.com,Inactive,Hamburg,Germany
+CUST100450,Nova Medical Solutions,Exporter,sales@novamedicalsolutions.com,Active,Kolkata,India
+CUST100451,Sterling Medical Solutions,Manufacturer,logistics@sterlingmedicalsolutions.com,Active,Rotterdam,Netherlands
+CUST100452,Horizon Medical Solutions,Manufacturer,imports@horizonmedicalsolutions.com,Active,Yokohama,Japan
+CUST100453,Pioneer Medical Solutions,Retailer,support@pioneermedicalsolutions.com,Active,Delhi,India
+CUST100454,Metro Medical Solutions,Exporter,operations@metromedicalsolutions.com,Active,Tokyo,Japan
+CUST100455,Quantum Medical Solutions,Importer,imports@quantummedicalsolutions.com,Inactive,Kolkata,India
+CUST100456,United Medical Solutions,Distributor,imports@unitedmedicalsolutions.com,Active,Shenzhen,China
+CUST100457,Pacific Medical Solutions,Exporter,support@pacificmedicalsolutions.com,Active,Chennai,India
+CUST100458,Alliance Medical Solutions,Importer,imports@alliancemedicalsolutions.com,Active,Shenzhen,China
+CUST100459,Elite Medical Solutions,Distributor,procurement@elitemedicalsolutions.com,Active,Singapore,Singapore
+CUST100460,Swift Medical Solutions,E-commerce,support@swiftmedicalsolutions.com,Inactive,Busan,South Korea
+CUST100461,Summit Medical Solutions,E-commerce,operations@summitmedicalsolutions.com,Active,Houston,United States
+CUST100462,Crystal Medical Solutions,Retailer,operations@crystalmedicalsolutions.com,Active,Shanghai,China
+CUST100463,Golden Medical Solutions,Manufacturer,operations@goldenmedicalsolutions.com,Active,Houston,United States
+CUST100464,GreenLeaf Medical Solutions,Importer,support@greenleafmedicalsolutions.com,Active,New York,United States
+CUST100465,Silverline Medical Solutions,E-commerce,sales@silverlinemedicalsolutions.com,Active,Dubai,United Arab Emirates
+CUST100466,Velocity Medical Solutions,E-commerce,logistics@velocitymedicalsolutions.com,Active,New York,United States
+CUST100467,Atlas Medical Solutions,Distributor,procurement@atlasmedicalsolutions.com,Active,Kolkata,India
+CUST100468,Fusion Medical Solutions,Retailer,exports@fusionmedicalsolutions.com,Active,New York,United States
+CUST100469,Vision Medical Solutions,Distributor,procurement@visionmedicalsolutions.com,Active,Kolkata,India
+CUST100470,Dynamic Medical Solutions,Manufacturer,logistics@dynamicmedicalsolutions.com,Active,Melbourne,Australia
+CUST100471,Royal Medical Solutions,Exporter,logistics@royalmedicalsolutions.com,Active,Delhi,India
+CUST100472,Precision Medical Solutions,E-commerce,sales@precisionmedicalsolutions.com,Active,Rotterdam,Netherlands
+CUST100473,Northern Medical Solutions,Importer,exports@northernmedicalsolutions.com,Active,Bengaluru,India
+CUST100474,Southern Medical Solutions,Distributor,logistics@southernmedicalsolutions.com,Active,Melbourne,Australia
+CUST100475,Eastern Medical Solutions,Importer,support@easternmedicalsolutions.com,Active,Sydney,Australia
+CUST100476,Western Medical Solutions,E-commerce,procurement@westernmedicalsolutions.com,Inactive,Yokohama,Japan
+CUST100477,Infinity Medical Solutions,Exporter,imports@infinitymedicalsolutions.com,Active,Houston,United States
+CUST100478,Bright Medical Solutions,Manufacturer,procurement@brightmedicalsolutions.com,Active,Shanghai,China
+CUST100479,Grand Medical Solutions,E-commerce,operations@grandmedicalsolutions.com,Active,Shenzhen,China
+CUST100480,Capital Medical Solutions,E-commerce,logistics@capitalmedicalsolutions.com,Active,Singapore,Singapore
+CUST100481,Zenith Packaging Solutions,Exporter,imports@zenithpackagingsolutions.com,Active,Houston,United States
+CUST100482,BlueWave Packaging Solutions,Distributor,imports@bluewavepackagingsolutions.com,Inactive,Busan,South Korea
+CUST100483,Orion Packaging Solutions,Importer,exports@orionpackagingsolutions.com,Active,Tokyo,Japan
+CUST100484,Sunrise Packaging Solutions,E-commerce,operations@sunrisepackagingsolutions.com,Active,Shenzhen,China
+CUST100485,Apex Packaging Solutions,E-commerce,logistics@apexpackagingsolutions.com,Active,Los Angeles,United States
+CUST100486,Vertex Packaging Solutions,Importer,operations@vertexpackagingsolutions.com,Active,Delhi,India
+CUST100487,Prime Packaging Solutions,E-commerce,imports@primepackagingsolutions.com,Active,Dubai,United Arab Emirates
+CUST100488,Evergreen Packaging Solutions,E-commerce,procurement@evergreenpackagingsolutions.com,Inactive,Houston,United States
+CUST100489,Global Packaging Solutions,Retailer,exports@globalpackagingsolutions.com,Active,Dubai,United Arab Emirates
+CUST100490,Nova Packaging Solutions,Importer,sales@novapackagingsolutions.com,Active,Sydney,Australia
+CUST100491,Sterling Packaging Solutions,Exporter,procurement@sterlingpackagingsolutions.com,Active,Yokohama,Japan
+CUST100492,Horizon Packaging Solutions,Exporter,logistics@horizonpackagingsolutions.com,Active,Ningbo,China
+CUST100493,Pioneer Packaging Solutions,Exporter,logistics@pioneerpackagingsolutions.com,Active,Tokyo,Japan
+CUST100494,Metro Packaging Solutions,Exporter,imports@metropackagingsolutions.com,On Hold,Sydney,Australia
+CUST100495,Quantum Packaging Solutions,Retailer,support@quantumpackagingsolutions.com,Active,Yokohama,Japan
+CUST100496,United Packaging Solutions,Manufacturer,operations@unitedpackagingsolutions.com,Inactive,Hamburg,Germany
+CUST100497,Pacific Packaging Solutions,Retailer,operations@pacificpackagingsolutions.com,Active,Tokyo,Japan
+CUST100498,Alliance Packaging Solutions,Importer,logistics@alliancepackagingsolutions.com,Active,Busan,South Korea
+CUST100499,Elite Packaging Solutions,Exporter,exports@elitepackagingsolutions.com,Active,Tokyo,Japan
+CUST100500,Swift Packaging Solutions,Distributor,operations@swiftpackagingsolutions.com,Active,Hyderabad,India
+CUST100501,Summit Packaging Solutions,E-commerce,logistics@summitpackagingsolutions.com,Active,Singapore,Singapore
+CUST100502,Crystal Packaging Solutions,Manufacturer,logistics@crystalpackagingsolutions.com,Active,Kolkata,India
+CUST100503,Golden Packaging Solutions,Manufacturer,imports@goldenpackagingsolutions.com,Active,Hyderabad,India
+CUST100504,GreenLeaf Packaging Solutions,Distributor,procurement@greenleafpackagingsolutions.com,Active,Hyderabad,India
+CUST100505,Silverline Packaging Solutions,Importer,procurement@silverlinepackagingsolutions.com,Active,Chennai,India
+CUST100506,Velocity Packaging Solutions,Distributor,imports@velocitypackagingsolutions.com,Active,Busan,South Korea
+CUST100507,Atlas Packaging Solutions,Retailer,exports@atlaspackagingsolutions.com,Inactive,Hamburg,Germany
+CUST100508,Fusion Packaging Solutions,E-commerce,imports@fusionpackagingsolutions.com,Active,New York,United States
+CUST100509,Vision Packaging Solutions,E-commerce,operations@visionpackagingsolutions.com,Inactive,Tokyo,Japan
+CUST100510,Dynamic Packaging Solutions,Retailer,imports@dynamicpackagingsolutions.com,Active,Yokohama,Japan
+CUST100511,Royal Packaging Solutions,Manufacturer,sales@royalpackagingsolutions.com,Active,Houston,United States
+CUST100512,Precision Packaging Solutions,Importer,support@precisionpackagingsolutions.com,Active,Tokyo,Japan
+CUST100513,Northern Packaging Solutions,Retailer,exports@northernpackagingsolutions.com,Active,Ningbo,China
+CUST100514,Southern Packaging Solutions,E-commerce,sales@southernpackagingsolutions.com,Active,Shanghai,China
+CUST100515,Eastern Packaging Solutions,Manufacturer,procurement@easternpackagingsolutions.com,Active,Sydney,Australia
+CUST100516,Western Packaging Solutions,Retailer,support@westernpackagingsolutions.com,Active,Ningbo,China
+CUST100517,Infinity Packaging Solutions,Retailer,operations@infinitypackagingsolutions.com,Active,Hyderabad,India
+CUST100518,Bright Packaging Solutions,Exporter,procurement@brightpackagingsolutions.com,Active,Shanghai,China
+CUST100519,Grand Packaging Solutions,Manufacturer,procurement@grandpackagingsolutions.com,Active,Singapore,Singapore
+CUST100520,Capital Packaging Solutions,Retailer,imports@capitalpackagingsolutions.com,Active,Houston,United States
+CUST100521,Zenith Plastics Solutions,E-commerce,imports@zenithplasticssolutions.com,Active,Busan,South Korea
+CUST100522,BlueWave Plastics Solutions,Manufacturer,logistics@bluewaveplasticssolutions.com,Active,Melbourne,Australia
+CUST100523,Orion Plastics Solutions,Distributor,imports@orionplasticssolutions.com,Active,Mumbai,India
+CUST100524,Sunrise Plastics Solutions,Exporter,imports@sunriseplasticssolutions.com,Active,Tokyo,Japan
+CUST100525,Apex Plastics Solutions,Distributor,sales@apexplasticssolutions.com,Active,Delhi,India
+CUST100526,Vertex Plastics Solutions,Retailer,imports@vertexplasticssolutions.com,Active,Singapore,Singapore
+CUST100527,Prime Plastics Solutions,Importer,procurement@primeplasticssolutions.com,Active,Tokyo,Japan
+CUST100528,Evergreen Plastics Solutions,Exporter,procurement@evergreenplasticssolutions.com,Active,Rotterdam,Netherlands
+CUST100529,Global Plastics Solutions,Exporter,imports@globalplasticssolutions.com,Active,Kolkata,India
+CUST100530,Nova Plastics Solutions,Importer,imports@novaplasticssolutions.com,Active,Bengaluru,India
+CUST100531,Sterling Plastics Solutions,Distributor,operations@sterlingplasticssolutions.com,Active,Sydney,Australia
+CUST100532,Horizon Plastics Solutions,Exporter,operations@horizonplasticssolutions.com,Active,Delhi,India
+CUST100533,Pioneer Plastics Solutions,Importer,imports@pioneerplasticssolutions.com,Active,Mumbai,India
+CUST100534,Metro Plastics Solutions,Retailer,sales@metroplasticssolutions.com,Active,Singapore,Singapore
+CUST100535,Quantum Plastics Solutions,Distributor,logistics@quantumplasticssolutions.com,Active,Houston,United States
+CUST100536,United Plastics Solutions,Retailer,exports@unitedplasticssolutions.com,Active,Ningbo,China
+CUST100537,Pacific Plastics Solutions,Importer,logistics@pacificplasticssolutions.com,Active,Melbourne,Australia
+CUST100538,Alliance Plastics Solutions,Manufacturer,sales@allianceplasticssolutions.com,Active,Singapore,Singapore
+CUST100539,Elite Plastics Solutions,Retailer,support@eliteplasticssolutions.com,On Hold,Singapore,Singapore
+CUST100540,Swift Plastics Solutions,E-commerce,procurement@swiftplasticssolutions.com,Inactive,Shenzhen,China
+CUST100541,Summit Plastics Solutions,Distributor,sales@summitplasticssolutions.com,Active,Incheon,South Korea
+CUST100542,Crystal Plastics Solutions,Retailer,exports@crystalplasticssolutions.com,Active,Kolkata,India
+CUST100543,Golden Plastics Solutions,Importer,exports@goldenplasticssolutions.com,Active,Delhi,India
+CUST100544,GreenLeaf Plastics Solutions,Exporter,sales@greenleafplasticssolutions.com,Active,Yokohama,Japan
+CUST100545,Silverline Plastics Solutions,Exporter,procurement@silverlineplasticssolutions.com,Active,Shenzhen,China
+CUST100546,Velocity Plastics Solutions,Distributor,procurement@velocityplasticssolutions.com,Inactive,Chennai,India
+CUST100547,Atlas Plastics Solutions,Importer,exports@atlasplasticssolutions.com,Active,Delhi,India
+CUST100548,Fusion Plastics Solutions,E-commerce,support@fusionplasticssolutions.com,Active,Hamburg,Germany
+CUST100549,Vision Plastics Solutions,Retailer,exports@visionplasticssolutions.com,Active,Delhi,India
+CUST100550,Dynamic Plastics Solutions,Manufacturer,imports@dynamicplasticssolutions.com,Active,Houston,United States
+CUST100551,Royal Plastics Solutions,Exporter,sales@royalplasticssolutions.com,Active,Tokyo,Japan
+CUST100552,Precision Plastics Solutions,Distributor,imports@precisionplasticssolutions.com,Active,Incheon,South Korea

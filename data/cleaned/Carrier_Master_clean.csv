@@ -1,0 +1,41 @@
+Carrier_ID,Carrier_Name,Carrier_Type,Contact_Details,Service_Status
+CAR1001,Maersk,Ocean Carrier,contact@maersk.com,Limited Service
+CAR1002,MSC,Ocean Carrier,contact@msc.com,Active
+CAR1003,CMA CGM,Ocean Carrier,contact@cma-cgm.com,Active
+CAR1004,Hapag-Lloyd,Ocean Carrier,contact@hapag-lloyd.com,Active
+CAR1005,ONE,Ocean Carrier,contact@one-line.com,Active
+CAR1006,Evergreen Marine,Ocean Carrier,contact@evergreen-marine.com,Active
+CAR1007,COSCO Shipping,Ocean Carrier,contact@coscoshipping.com,Active
+CAR1008,OOCL,Ocean Carrier,contact@oocl.com,Suspended
+CAR1009,HMM,Ocean Carrier,contact@hmm21.com,Active
+CAR1010,Yang Ming,Ocean Carrier,contact@yangming.com,Active
+CAR1011,ZIM,Ocean Carrier,contact@zim.com,Active
+CAR1012,PIL,Ocean Carrier,contact@pilship.com,Active
+CAR1013,Wan Hai Lines,Ocean Carrier,contact@wanhai.com,Active
+CAR1014,SITC,Feeder Carrier,contact@sitc.com,Active
+CAR1015,X-Press Feeders,Feeder Carrier,contact@x-pressfeeders.com,Active
+CAR1016,Unifeeder,Feeder Carrier,contact@unifeeder.com,Active
+CAR1017,Seaboard Marine,Feeder Carrier,contact@seaboardmarine.com,Active
+CAR1018,Matson,Ocean Carrier,contact@matson.com,Limited Service
+CAR1019,K Line,Ocean Carrier,contact@kline.com,Active
+CAR1020,MOL,Ocean Carrier,contact@molgroup.com,Active
+CAR1021,NYK Line,Ocean Carrier,contact@nykline.com,Active
+CAR1022,Pacific International Lines,Ocean Carrier,contact@pilship.com,Active
+CAR1023,Swire Shipping,Ocean Carrier,contact@swireshipping.com,Active
+CAR1024,Hamburg Süd,Ocean Carrier,contact@hamburgsud.com,Active
+CAR1025,Arkas Line,Feeder Carrier,contact@arkasline.com,Suspended
+CAR1026,TS Lines,Feeder Carrier,contact@tslines.com,Active
+CAR1027,Emirates Shipping Line,Ocean Carrier,contact@emiratesline.com,Suspended
+CAR1028,Gold Star Line,Feeder Carrier,contact@goldstarline.com,Active
+CAR1029,Regional Container Lines,Feeder Carrier,contact@rclgroup.com,Limited Service
+CAR1030,Namsung Shipping,Feeder Carrier,contact@namsung.co.kr,Active
+CAR1031,DB Schenker,Integrated Logistics Provider,contact@dbschenker.com,Active
+CAR1032,DHL Global Forwarding,Integrated Logistics Provider,contact@dhl.com,Active
+CAR1033,Kuehne+Nagel,Integrated Logistics Provider,contact@kuehne-nagel.com,Suspended
+CAR1034,DSV,Integrated Logistics Provider,contact@dsv.com,Active
+CAR1035,CEVA Logistics,Integrated Logistics Provider,contact@cevalogistics.com,Active
+CAR1036,GEODIS,Integrated Logistics Provider,contact@geodis.com,Active
+CAR1037,Expeditors,Integrated Logistics Provider,contact@expeditors.com,Active
+CAR1038,Sinokor Merchant Marine,Ocean Carrier,contact@sinokor.co.kr,Active
+CAR1039,SM Line,Ocean Carrier,contact@smlinecorp.com,Active
+CAR1040,Iran Shipping Lines,Ocean Carrier,contact@isl.net,Limited Service

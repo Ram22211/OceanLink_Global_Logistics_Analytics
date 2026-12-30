@@ -1,0 +1,58 @@
+﻿Port_ID,Port_Name,Country,Port_Type,Port_Source,Shipments_As_Origin,Shipments_As_Destination,Total_Shipments,Completed_Deliveries,On_Time_Pct,Avg_Delay_Days,Delayed_Status_Count
+AEAUH,Khalifa Port,United Arab Emirates,Seaport,Original,0,0,0,,,,0
+AEJEA,Jebel Ali Port,United Arab Emirates,Seaport,Original,571,506,1077,324.0,38.0,2.0,50
+AUMEL,Port of Melbourne,Australia,Seaport,Original,506,420,926,266.0,35.0,2.1,43
+AUSYD,Port of Sydney,Australia,Seaport,Added from shipment data,440,496,936,329.0,40.1,2.0,44
+BEANR,Port of Antwerp-Bruges,Belgium,Seaport,Original,429,555,984,350.0,36.0,2.1,51
+BRSSZ,Port of Santos,Brazil,Seaport,Original,381,522,903,338.0,37.0,2.0,50
+CAVAN,Port of Vancouver,Canada,Seaport,Original,479,412,891,280.0,36.1,2.4,54
+CLVAP,Port of Valparaíso,Chile,Seaport,Original,0,0,0,,,,0
+CNGZU,Port of Guangzhou,China,Seaport,Original,0,0,0,,,,0
+CNNGB,Port of Ningbo-Zhoushan,China,Seaport,Original,529,542,1071,357.0,38.7,1.8,40
+CNQDG,Port of Qingdao,China,Seaport,Added from shipment data,461,478,939,313.0,38.3,2.0,40
+CNSHA,Port of Shanghai,China,Seaport,Original,483,559,1042,362.0,35.6,2.4,67
+CNSZX,Port of Shenzhen,China,Seaport,Original,0,0,0,,,,0
+CNXMN,Port of Xiamen,China,Seaport,Added from shipment data,537,518,1055,325.0,41.8,1.7,41
+COCTG,Port of Cartagena,Colombia,Seaport,Added from shipment data,405,464,869,284.0,32.4,2.4,46
+DEHAM,Port of Hamburg,Germany,Seaport,Original,496,562,1058,356.0,36.2,2.1,52
+EGALY,Port of Alexandria,Egypt,Seaport,Added from shipment data,479,496,975,325.0,37.2,2.2,52
+EGPSD,Port Said,Egypt,Seaport,Original,0,0,0,,,,0
+ESALG,Port of Algeciras,Spain,Seaport,Original,0,0,0,,,,0
+ESVLC,Port of Valencia,Spain,Seaport,Added from shipment data,558,490,1048,308.0,35.1,2.2,45
+FRLEH,Port of Le Havre,France,Seaport,Original,493,493,986,315.0,39.4,1.9,47
+GBFXT,Port of Felixstowe,United Kingdom,Seaport,Original,504,513,1017,341.0,35.2,2.2,56
+GRPIR,Port of Piraeus,Greece,Seaport,Original,0,0,0,,,,0
+HKHKG,Port of Hong Kong,Hong Kong SAR,Seaport,Original,436,458,894,303.0,35.0,2.2,46
+IDJKT,Port of Jakarta,Indonesia,Seaport,Added from shipment data,474,437,911,280.0,40.0,2.1,41
+INCCU,Syama Prasad Mookerjee Port (Kolkata),India,River Port,Original,0,0,0,,,,0
+INCOK,Cochin Port,India,Seaport,Original,0,0,0,,,,0
+INMAA,Chennai Port,India,Seaport,Original,0,0,0,,,,0
+INMUN,Mundra Port,India,Seaport,Original,441,534,975,347.0,36.0,2.3,72
+INNSA,Jawaharlal Nehru Port (Nhava Sheva),India,Seaport,Original,407,541,948,354.0,33.9,2.1,49
+INVTZ,Visakhapatnam Port,India,Seaport,Original,0,0,0,,,,0
+ITGOA,Port of Genoa,Italy,Seaport,Original,525,451,976,288.0,33.0,2.4,48
+JPTYO,Port of Tokyo,Japan,Seaport,Added from shipment data,471,598,1069,381.0,36.5,2.1,57
+JPYOK,Port of Yokohama,Japan,Seaport,Added from shipment data,547,529,1076,360.0,36.4,2.2,53
+KRINC,Port of Incheon,South Korea,Seaport,Added from shipment data,468,452,920,294.0,36.4,2.2,44
+KRPUS,Port of Busan,South Korea,Seaport,Original,464,510,974,343.0,34.1,2.2,52
+MXVER,Port of Veracruz,Mexico,Seaport,Added from shipment data,434,531,965,349.0,37.2,2.0,49
+MXZLO,Port of Manzanillo,Mexico,Seaport,Original,0,0,0,,,,0
+MYPKG,Port Klang,Malaysia,Seaport,Original,0,0,0,,,,0
+MYTPP,Port of Tanjung Pelepas,Malaysia,Seaport,Added from shipment data,509,516,1025,306.0,32.4,2.3,55
+NLRTM,Port of Rotterdam,Netherlands,Seaport,Original,564,533,1097,364.0,35.2,2.1,48
+NZAKL,Port of Auckland,New Zealand,Seaport,Original,0,0,0,,,,0
+OMSOH,Port of Sohar,Oman,Seaport,Original,0,0,0,,,,0
+PADOB,Port of Balboa,Panama,Seaport,Original,0,0,0,,,,0
+PHMNL,Port of Manila,Philippines,Seaport,Added from shipment data,590,502,1092,326.0,38.7,2.3,60
+QADOH,Hamad Port (Doha),Qatar,Seaport,Added from shipment data,557,396,953,252.0,35.3,2.2,37
+SARUH,King Abdulaziz Port (Dammam),Saudi Arabia,Seaport,Original,526,501,1027,337.0,39.5,1.9,52
+SGSIN,Port of Singapore,Singapore,Seaport,Original,519,515,1034,324.0,32.7,2.3,52
+THLCH,Laem Chabang Port,Thailand,Seaport,Original,518,528,1046,352.0,38.6,2.0,55
+TWKHH,Port of Kaohsiung,Taiwan,Seaport,Added from shipment data,501,423,924,272.0,37.5,1.9,35
+USHOU,Port of Houston,United States,Seaport,Added from shipment data,495,508,1003,328.0,34.1,2.1,42
+USLAX,Port of Los Angeles,United States,Seaport,Original,607,521,1128,321.0,38.3,1.9,41
+USLGB,Port of Long Beach,United States,Seaport,Original,0,0,0,,,,0
+USNYC,Port of New York & New Jersey,United States,Seaport,Original,526,506,1032,329.0,38.6,2.1,57
+USSAV,Port of Savannah,United States,Seaport,Added from shipment data,601,592,1193,384.0,38.8,1.7,38
+VNSGN,Port of Ho Chi Minh City,Vietnam,Seaport,Original,561,453,1014,278.0,36.7,2.4,57
+ZADUR,Port of Durban,South Africa,Seaport,Original,508,439,947,293.0,36.2,2.1,46

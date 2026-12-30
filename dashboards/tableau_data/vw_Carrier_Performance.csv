@@ -1,0 +1,41 @@
+﻿Carrier_ID,Carrier_Name,Carrier_Type,Service_Status,Shipments,Completed_Deliveries,On_Time_Pct,Delayed_Status_Pct,Avg_Transit_Days,Avg_Delay_Days,Avg_Cost_Per_Shipment
+CAR1030,Namsung Shipping,Feeder Carrier,Active,406,267,39.0,13.9,21.2,2.1,182847.0
+CAR1016,Unifeeder,Feeder Carrier,Active,526,346,39.9,13.0,20.5,1.9,189243.0
+CAR1004,Hapag-Lloyd,Ocean Carrier,Active,429,274,39.1,12.8,21.0,1.9,178891.0
+CAR1031,DB Schenker,Integrated Logistics Provider,Active,507,342,35.1,14.6,21.0,2.2,179699.0
+CAR1017,Seaboard Marine,Feeder Carrier,Active,483,312,37.2,12.5,21.5,2.1,183766.0
+CAR1013,Wan Hai Lines,Ocean Carrier,Active,436,285,31.9,13.7,21.2,2.2,183392.0
+CAR1003,CMA CGM,Ocean Carrier,Active,570,352,35.2,19.6,21.5,2.5,185423.0
+CAR1032,DHL Global Forwarding,Integrated Logistics Provider,Active,426,263,33.8,16.0,22.0,2.2,188317.0
+CAR1040,Iran Shipping Lines,Ocean Carrier,Limited Service,500,317,37.9,14.8,20.9,2.0,196076.0
+CAR1020,MOL,Ocean Carrier,Active,562,359,35.9,15.6,21.0,2.1,199378.0
+CAR1001,Maersk,Ocean Carrier,Limited Service,513,348,35.1,13.5,21.2,2.0,183512.0
+CAR1007,COSCO Shipping,Ocean Carrier,Active,511,326,33.1,19.0,21.0,2.5,188848.0
+CAR1011,ZIM,Ocean Carrier,Active,513,347,35.2,18.2,21.4,2.3,192259.0
+CAR1027,Emirates Shipping Line,Ocean Carrier,Suspended,476,305,34.8,17.4,21.4,2.4,191107.0
+CAR1021,NYK Line,Ocean Carrier,Active,507,308,37.0,14.9,20.8,2.1,185142.0
+CAR1037,Expeditors,Integrated Logistics Provider,Active,547,376,38.0,16.5,21.3,2.1,189683.0
+CAR1033,Kuehne+Nagel,Integrated Logistics Provider,Suspended,412,271,36.5,17.7,21.3,2.3,184086.0
+CAR1023,Swire Shipping,Ocean Carrier,Active,490,313,36.4,16.3,20.8,2.1,182887.0
+CAR1038,Sinokor Merchant Marine,Ocean Carrier,Active,605,396,37.9,14.1,21.1,2.1,189410.0
+CAR1009,HMM,Ocean Carrier,Active,466,320,40.6,13.8,20.9,2.0,189380.0
+CAR1018,Matson,Ocean Carrier,Limited Service,526,333,36.6,13.5,21.1,2.0,197940.0
+CAR1012,PIL,Ocean Carrier,Active,475,298,34.2,14.1,21.0,2.2,185219.0
+CAR1034,DSV,Integrated Logistics Provider,Active,481,303,34.7,16.2,21.0,2.2,183293.0
+CAR1026,TS Lines,Feeder Carrier,Active,510,315,40.0,14.3,20.5,1.8,191047.0
+CAR1014,SITC,Feeder Carrier,Active,515,313,35.1,15.0,21.6,2.2,183493.0
+CAR1035,CEVA Logistics,Integrated Logistics Provider,Active,442,281,35.9,15.3,21.1,2.1,192765.0
+CAR1039,SM Line,Ocean Carrier,Active,533,337,35.0,14.2,21.5,2.1,197623.0
+CAR1006,Evergreen Marine,Ocean Carrier,Active,537,351,32.5,16.2,20.7,2.3,187619.0
+CAR1005,ONE,Ocean Carrier,Active,517,339,37.2,16.2,21.0,2.2,188035.0
+CAR1024,Hamburg Süd,Ocean Carrier,Active,469,321,37.1,14.3,20.3,2.0,169328.0
+CAR1036,GEODIS,Integrated Logistics Provider,Active,475,314,39.8,12.7,21.0,1.8,182739.0
+CAR1010,Yang Ming,Ocean Carrier,Active,559,348,35.1,14.9,21.2,2.2,198745.0
+CAR1022,Pacific International Lines,Ocean Carrier,Active,469,310,39.0,16.5,21.3,2.0,170613.0
+CAR1028,Gold Star Line,Feeder Carrier,Active,490,307,33.2,14.7,22.1,2.2,187270.0
+CAR1002,MSC,Ocean Carrier,Active,525,345,36.2,15.1,21.4,2.2,189459.0
+CAR1029,Regional Container Lines,Feeder Carrier,Limited Service,490,313,36.4,15.0,21.0,2.0,189664.0
+CAR1019,K Line,Ocean Carrier,Active,520,345,42.0,14.8,20.8,2.0,193837.0
+CAR1025,Arkas Line,Feeder Carrier,Suspended,449,293,37.9,15.7,21.2,2.1,185082.0
+CAR1015,X-Press Feeders,Feeder Carrier,Active,582,379,36.9,14.2,21.1,2.1,184488.0
+CAR1008,OOCL,Ocean Carrier,Suspended,551,366,39.1,15.8,21.8,2.0,181093.0
